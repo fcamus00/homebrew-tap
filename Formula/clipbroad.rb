@@ -1,8 +1,8 @@
 class Clipbroad < Formula
   desc "Share the clipboard between your own machines, peer-to-peer"
   homepage "https://github.com/fcamus00/clipbroad"
-  url "https://github.com/fcamus00/clipbroad/releases/download/v0.4.4/clipbroad-v0.4.4-macos-aarch64.tar.gz"
-  sha256 "e9c24924c77f585b91abc1f3cf273f7d6bf8434aa74408664a02ca04151df77d"
+  url "https://github.com/fcamus00/clipbroad/releases/download/v0.4.5/clipbroad-v0.4.5-macos-aarch64.tar.gz"
+  sha256 "0439829a86d92ab8da31b5306508927b6feb8eb836b8cbb2797a2e71feb913e8"
   license any_of: ["MIT", "Apache-2.0"]
 
   # Releases only ship an Apple Silicon build.
